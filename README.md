@@ -1,4 +1,4 @@
-# AIM-Robotics
+# GIAR-UNITREE-G1
 
 Unitree G1 robot development examples and utilities
 
