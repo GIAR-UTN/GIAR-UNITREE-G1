@@ -7,7 +7,7 @@ Unitree G1 robot development examples and utilities
 ## Project Structure
 
 ```
-AIM-Robotics/
+GIAR-UNITREE-G1/
 ├── SLAM/               # LiDAR SLAM system (Livox Mid-360 + KISS-ICP)
 ├── LiDAR/              # LiDAR streaming and visualization
 ├── RealSense/          # Intel RealSense camera utilities
