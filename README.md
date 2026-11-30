@@ -103,4 +103,5 @@ Device: Orin
 ---
 
 Original Source Code by AIM Robotics
+
 Grupo de Inteligencia Artificial y Robótica - UTN FRBA 2026
